@@ -1,0 +1,91 @@
+
+[
+  {
+    "id": 1,
+    "nom": "Monstera Deliciosa",
+    "nomScientifique": "Monstera deliciosa",
+    "categorie": "Intérieur",
+    "exposition": "Lumière indirecte",
+    "quantite": 12,
+    "prix": 180,
+    "description": "Plante tropicale connue pour ses grandes feuilles découpées.",
+    "image": "/images/monstera.jpg"
+  },
+  {
+    "id": 2,
+    "nom": "Pothos",
+    "nomScientifique": "Epipremnum aureum",
+    "categorie": "Intérieur",
+    "exposition": "Mi-ombre",
+    "quantite": 8,
+    "prix": 90,
+    "description": "Plante facile à entretenir qui peut pousser en suspension.",
+    "image": "/images/pothos.jpg"
+  },
+  {
+    "id": 3,
+    "nom": "Sansevieria",
+    "nomScientifique": "Dracaena trifasciata",
+    "categorie": "Intérieur",
+    "exposition": "Lumière indirecte",
+    "quantite": 3,
+    "prix": 120,
+    "description": "Plante résistante qui nécessite peu d'arrosage.",
+    "image": "/images/sansevieria.jpg"
+  },
+  {
+    "id": 4,
+    "nom": "Ficus Elastica",
+    "nomScientifique": "Ficus elastica",
+    "categorie": "Intérieur",
+    "exposition": "Lumière indirecte",
+    "quantite": 15,
+    "prix": 220,
+    "description": "Plante décorative avec de grandes feuilles brillantes.",
+    "image": "/images/ficus.jpg"
+  },
+  {
+    "id": 5,
+    "nom": "Aloe Vera",
+    "nomScientifique": "Aloe vera",
+    "categorie": "Succulente",
+    "exposition": "Plein soleil",
+    "quantite": 5,
+    "prix": 75,
+    "description": "Plante succulente appréciant les endroits lumineux.",
+    "image": "/images/aloe-vera.jpg"
+  },
+  {
+    "id": 6,
+    "nom": "Calathea Orbifolia",
+    "nomScientifique": "Goeppertia orbifolia",
+    "categorie": "Intérieur",
+    "exposition": "Mi-ombre",
+    "quantite": 2,
+    "prix": 160,
+    "description": "Plante décorative aux feuilles arrondies et aux motifs argentés.",
+    "image": "/images/calathea.jpg"
+  },
+  {
+    "id": 7,
+    "nom": "Lavande",
+    "nomScientifique": "Lavandula angustifolia",
+    "categorie": "Aromatique",
+    "exposition": "Plein soleil",
+    "quantite": 20,
+    "prix": 65,
+    "description": "Plante aromatique parfumée appréciant le soleil.",
+    "image": "/images/lavande.jpg"
+  },
+  {
+    "id": 8,
+    "nom": "Cactus",
+    "nomScientifique": "Cactaceae",
+    "categorie": "Succulente",
+    "exposition": "Plein soleil",
+    "quantite": 0,
+    "prix": 45,
+    "description": "Petite plante résistante adaptée aux environnements secs.",
+    "image": "/images/cactus.jpg"
+  }
+]
