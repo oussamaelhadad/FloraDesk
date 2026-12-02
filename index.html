@@ -12,9 +12,7 @@
 <header class="bg-white/95 border-b border-[#DCE8DF] shadow-sm">
     <nav class="max-w-7xl mx-auto px-5 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
 
-<a href="#" class="text-2xl font-bold text-[#173B2B]">
-🌿 FloraDesk
- </a>
+<a href="#" class="text-2xl font-bold text-[#173B2B]">🌿 FloraDesk</a>
  
  <ul class="flex flex-wrap justify-center gap-6 text-sm font-semibold text-[#334155]">
     <li>
@@ -38,12 +36,11 @@ Inventaire</a>
  </header>
 
 
- <!-- Main -->
-  <main class="max-w-7xl mx-auto px-5 py-8 space-y-10">
-
+<!-- Main -->
+<main class="max-w-7xl mx-auto px-5 py-8 space-y-10">
 
     <!-- Dashboard -->
-    <section id="dashboard" aria-labelledby="dashboard-title">
+<section id="dashboard" aria-labelledby="dashboard-title">
 
 <div class="mb-6 bg-[#173B2B]/96 rounded-2xl p-6 shadow-lg">
 
@@ -61,224 +58,175 @@ Suivez votre inventaire et la santé de votre stock.
 </div>
 
 
-      <!-- KPIs -->
-      <div id="kpis" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<!-- KPIs -->
+<div id="kpis" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 
-        <!-- Références -->
-        <article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
+<!-- Références -->
+<article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
 
-          <div class="flex justify-between items-center mb-4">
+<div class="flex justify-between items-center mb-4">
 
-            <h2 class="text-sm font-semibold text-[#475569]">
-              Nombre de références
-            </h2>
+<h2 class="text-sm font-semibold text-[#475569]">
+Nombre de références
+</h2>
 
-            <span class="bg-[#DCFCE7] p-3 rounded-xl text-xl">
-              🌱
-            </span>
+<span class="bg-[#DCFCE7] p-3 rounded-xl text-xl">🌱</span>
 
-          </div>
+</div>
 
-          <p id="total-references" class="text-3xl font-bold text-[#173B2B]" aria-live="polite">
-            0
-          </p>
+<p id="total-references" class="text-3xl font-bold text-[#173B2B]" aria-live="polite">0</p>
 
-          <p class="text-xs text-[#64748B] mt-2">
-            Espèces enregistrées
-          </p>
+<p class="text-xs text-[#64748B] mt-2">
+Espèces enregistrées
+</p>
 
-        </article>
+</article>
 
+<!-- Quantité -->
+<article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
 
-        <!-- Quantité -->
-        <article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
+<div class="flex justify-between items-center mb-4">
 
-          <div class="flex justify-between items-center mb-4">
+<h2 class="text-sm font-semibold text-[#475569]">Quantité totale</h2>
 
-            <h2 class="text-sm font-semibold text-[#475569]">
-              Quantité totale
-            </h2>
+<span class="bg-[#DBEAFE] p-3 rounded-xl text-xl">📦</span>
 
-    <span class="bg-[#DBEAFE] p-3 rounded-xl text-xl">
-          📦
-        </span>
+</div>
 
-          </div>
+<p id="total-quantite" class="text-3xl font-bold text-[#173B2B]" aria-live="polite">0</p>
 
-          <p id="total-quantite" class="text-3xl font-bold text-[#173B2B]" aria-live="polite">
-            0
-          </p>
+<p class="text-xs text-[#64748B] mt-2">Plantes disponibles</p>
 
-          <p class="text-xs text-[#64748B] mt-2">
-            Plantes disponibles
-          </p>
-
-        </article>
+</article>
 
 
-        <!-- Valeur -->
-        <article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
+<!-- Valeur -->
+<article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
 
-          <div class="flex justify-between items-center mb-4">
+<div class="flex justify-between items-center mb-4">
 
-            <h2 class="text-sm font-semibold text-[#475569]">
-              Valeur totale du stock
-            </h2>
+<h2 class="text-sm font-semibold text-[#475569]">Valeur totale du stock</h2>
 
-            <span class="bg-[#FEF3C7] p-3 rounded-xl text-xl">
-              💰
-            </span>
+<span class="bg-[#FEF3C7] p-3 rounded-xl text-xl">💰</span>
 
-          </div>
+</div>
 
-          <p id="total-valeur" class="text-3xl font-bold text-[#173B2B]" aria-live="polite">
-            0 DH
-          </p>
+<p id="total-valeur" class="text-3xl font-bold text-[#173B2B]" aria-live="polite"> 0 DH</p>
 
-          <p class="text-xs text-[#64748B] mt-2">
-            Valeur estimée de votre inventaire
-          </p>
+<p class="text-xs text-[#64748B] mt-2">Valeur estimée de votre inventaire</p>
+</article>
 
-        </article>
+</div>
 
-      </div>
-
-    </section>
+</section>
 
 
-    <!-- Météo -->
-    <section id="meteo" aria-labelledby="meteo-title">
+<!-- Météo -->
+<section id="meteo" aria-labelledby="meteo-title">
 
-      <div class="bg-white rounded-2xl shadow-lg border border-[#DCE8DF] p-6 md:p-8">
+<div class="bg-white rounded-2xl shadow-lg border border-[#DCE8DF] p-6 md:p-8">
 
-        <div class="mb-6">
+<div class="mb-6">
 
-          <h2 id="meteo-title" class="text-xl font-bold text-[#173B2B]">
-            🌤️ Météo & arrosage
-          </h2>
+<h2 id="meteo-title" class="text-xl font-bold text-[#173B2B]"> 🌤️ Météo & arrosage</h2>
 
-          <p class="text-sm text-[#64748B] mt-2">
-            Consultez la météo pour adapter l'arrosage de vos plantes.
-          </p>
+<p class="text-sm text-[#64748B] mt-2">Consultez la météo pour adapter l'arrosage de vos plantes.</p>
+</div>
 
-        </div>
+<!-- Recherche ville -->
+<form id="meteo-form" class="flex flex-col sm:flex-row gap-3">
 
+<div class="flex-1">
 
-        <!-- Recherche ville -->
-        <form id="meteo-form" class="flex flex-col sm:flex-row gap-3">
+<label for="ville" class="block text-sm font-semibold text-[#334155] mb-2">
+Ville</label>
 
-          <div class="flex-1">
+<input
+type="text"
+id="ville"
+name="ville"
+placeholder="Ex : Nador, Agadir, Rabat..."
+class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:text-[#94A3B8] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition"
+aria-describedby="meteo-error"></div>
 
-            <label for="ville" class="block text-sm font-semibold text-[#334155] mb-2">
-              Ville
-            </label>
+<button
+type="submit"
+class="sm:self-end bg-[#16834A] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#126B3C] active:scale-95 transition">
+Rechercher</button>
+</form>
 
-            <input
-              type="text"
-              id="ville"
-              name="ville"
-              placeholder="Ex : Nador, Agadir, Rabat..."
-              class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:text-[#94A3B8] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition"
-              aria-describedby="meteo-error"
-            >
-
-          </div>
-
-          <button
-            type="submit"
-            class="sm:self-end bg-[#16834A] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#126B3C] active:scale-95 transition"
-          >
-            Rechercher
-          </button>
-
-        </form>
+<!-- Loading -->
+ <p id="meteo-loading" hidden aria-live="polite" class="text-[#16834A] font-medium text-sm mt-4">Chargement de la météo...</p>
 
 
-        <!-- Loading -->
-        <p
-          id="meteo-loading"
-          hidden
-          aria-live="polite"
-          class="text-[#16834A] font-medium text-sm mt-4"
-        >
-          Chargement de la météo...
-        </p>
+<!-- Error -->
+ <p id="meteo-error" role="alert" class="text-red-600 text-sm mt-3"></p>
 
 
-        <!-- Error -->
-        <p id="meteo-error" role="alert" class="text-red-600 text-sm mt-3"></p>
+<!-- Résultats météo -->
+<div id="meteo-resultats" class="mt-6">
+
+<!-- Résultats générés par JavaScript -->
+
+</div>
+
+</div>
+
+</section>
 
 
-        <!-- Résultats météo -->
-        <div id="meteo-resultats" class="mt-6">
+<!-- Ajouter une plante --><section id="ajouter-plante" aria-labelledby="form-title">
+<div class="bg-white rounded-2xl shadow-lg border border-[#DCE8DF] p-6 md:p-8">
 
-          <!-- Résultats générés par JavaScript -->
+<div class="mb-6">
 
-        </div>
+<h2 id="form-title" class="text-xl font-bold text-[#173B2B]"> ➕ Ajouter une plante</h2>
 
-      </div>
-
-    </section>
-
-
-    <!-- Ajouter une plante -->
-       <section id="ajouter-plante" aria-labelledby="form-title">
-
- <div class="bg-white rounded-2xl shadow-lg border border-[#DCE8DF] p-6 md:p-8">
-
- <div class="mb-6">
-
- <h2 id="form-title" class="text-xl font-bold text-[#173B2B]">
-     ➕ Ajouter une plante
- </h2>
-
-          <p class="text-sm text-[#64748B] mt-2">
-            Enregistrez une nouvelle plante dans votre inventaire.
-          </p>
-
-        </div>
+<p class="text-sm text-[#64748B] mt-2">
+Enregistrez une nouvelle plante dans votre inventaire.</p>
+</div>
 
 
 <form id="plant-form" class="grid grid-cols-1 md:grid-cols-2 gap-5">
 
 
-          <!-- Nom -->
-  <div>
+<!-- Nom -->
+<div>
 
-    <label for="nom" class="block text-sm font-semibold text-[#334155] mb-2">
-        Nom commun *
-    </label>
+<label for="nom" class="block text-sm font-semibold text-[#334155] mb-2">
+Nom commun *</label>
 
-    <input
-  type="text"
-  id="nom"
- name="nom"
- placeholder="Ex : Menthe verte"
- class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:text-[#94A3B8] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition"
- aria-describedby="nom-error">
+<input
+type="text"
+id="nom"
+name="nom"
+placeholder="Ex : Menthe verte"
+class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:text-[#94A3B8] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition"
+aria-describedby="nom-error">
 
 <p id="nom-error" class="text-red-600 text-sm mt-1"></p>
- </div>
- <!-- Nom scientifique -->
-   <div>
-<label for="nom-scientifique" class="block text-sm font-semibold text-[#334155] mb-2">
-     Nom scientifique
-    </label>
+</div>
+<!-- Nom scientifique -->
+<div>
+<label for="nom-scientifique" class="block text-sm font-semibold text-[#334155] mb-2"> Nom scientifique * </label>
 
-    <input
-    type="text"
-    id="nom-scientifique"
-    name="nomScientifique"
-    placeholder="Ex : Mentha spicata"
-    class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:text-[#94A3B8] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition" >
-    </div>
+<input
+type="text"
+id="nom-scientifique"
+name="nomScientifique"
+placeholder="Ex : Mentha spicata"
+class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:text-[#94A3B8] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition" 
+aria-describedby="nomSC-error">
 
-  <!-- Catégorie -->
+<p id="nomSC-error" class="text-red-600 text-sm mt-1"></p>
+</div>
+
+<!-- Catégorie -->
   <div>
 
-    <label for="categorie" class="block text-sm font-semibold text-[#334155] mb-2">
-              Catégorie *
-            </label>
+<label for="categorie" class="block text-sm font-semibold text-[#334155] mb-2">
+Catégorie *
+</label>
 
  <select
  id="categorie"
@@ -308,7 +256,10 @@ Suivez votre inventaire et la santé de votre stock.
 <select
 id="exposition"
  name="exposition"
-class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition">
+class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition"
+aria-describedby="categorie-error">
+<p id="exposition-error" class="text-red-600 text-sm mt-1"></p>
+
 
 <option value="">Choisir une exposition</option>
  <option value="Plein soleil">Plein soleil</option>
@@ -317,6 +268,7 @@ class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] rounded-xl px-
 <option value="Lumière indirecte">Lumière indirecte</option>
 
 </select>
+
 
 </div>
 
@@ -361,7 +313,7 @@ aria-describedby="quantite-error">
   <div class="md:col-span-2">
 
   <label for="image" class="block text-sm font-semibold text-[#334155] mb-2">
-              URL de l'image (optionnelle)
+URL de l'image (optionnelle)
  </label>
 
 <input
@@ -372,13 +324,13 @@ placeholder="https://example.com/plante.jpg"
 class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:text-[#94A3B8] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition"
 aria-describedby="image-error">
 
-            <p id="image-error" class="text-red-600 text-sm mt-1"></p>
+<p id="image-error" class="text-red-600 text-sm mt-1"></p>
 
-          </div>
+</div>
 
 
-          <!-- Button -->
-          <div class="md:col-span-2 flex justify-end">
+<!-- Button -->
+<div class="md:col-span-2 flex justify-end">
 
  <button
 type="submit"
