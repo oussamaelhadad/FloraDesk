@@ -160,3 +160,19 @@ export function VFormulaire(ajouterPlante) {
 });
 
 }
+
+let idAModifier = null;
+
+export function remplirFormulaire(plante) {
+
+    idAModifier = plante.id;
+
+    nom.value = plante.name;
+    nomSC.value = plante.nomScientifique;
+    categorie.value = plante.category;
+    quantite.value = plante.quantity;
+    exposition.value = plante.exposition;
+    prix.value = plante.price;
+    imgurl.value = plante.image;
+
+}
