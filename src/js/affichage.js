@@ -12,8 +12,14 @@ container.innerHTML = "";
     const prix = document.createElement("p");
     const stock = document.createElement("span");
     const image = document.createElement("img");
-    const btnM = document.createElement("buttun");
+    const btnM = document.createElement("button");
     const btnS = document.createElement("button");
+
+    btnM.dataset.id = plante.id;
+    btnS.dataset.id = plante.id;
+
+    btnM.dataset.action = "modifier";
+    btnS.dataset.action = "supprimer";
 
     image.src = plante.image;
     image.alt = plante.name;
@@ -63,8 +69,7 @@ const valeur = document.getElementById("total-valeur");
 
 export function afficherKPIs(plantes) {
 
-
-    references.textContent = plantes.length;
+    references.textContent  = plantes.filter(plante => plante.price > 0).length;
 
     quantite.textContent = plantes.reduce((total, plante) => total + plante.quantity, 0);
 

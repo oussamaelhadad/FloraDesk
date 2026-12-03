@@ -142,7 +142,7 @@ export function VFormulaire(ajouterPlante) {
         ){
 
     const nouvellePlante = {
-    id: Date.now(),
+    id: idAModifier || Date.now(),
     name: nom.value.trim(),
     nomScientifique: nomSC.value.trim(),
     category: categorie.value,
@@ -155,6 +155,9 @@ export function VFormulaire(ajouterPlante) {
  ajouterPlante(nouvellePlante);
 
  form.reset();
+
+ idAModifier = null;
+
 
  }
 });

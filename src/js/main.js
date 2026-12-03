@@ -2,7 +2,7 @@ import "../css/style.css";
 import { getPlantes } from "./plants.js";
 import { afficherPlantes } from "./affichage.js";
 import { afficherKPIs } from "./affichage.js";
-import { VFormulaire } from "./validation.js";
+import { VFormulaire, remplirFormulaire } from "./validation.js";
 let plantes = await getPlantes();
 
 
@@ -12,9 +12,34 @@ afficherPlantes(plantes);
 afficherKPIs(plantes);
 
 VFormulaire((nouvellePlante) => {
-plantes.push(nouvellePlante);
+ const index = plantes.findIndex(
+        (p) => p.id === nouvellePlante.id
+    );
+
+    if (index !== -1) {
+        plantes[index] = nouvellePlante;
+    } else {
+        plantes.push(nouvellePlante);
+    }
+
+
 afficherPlantes(plantes);
 afficherKPIs(plantes);
 
 });
 
+const container = document.getElementById("plants-container");
+
+container.addEventListener("click", (event) => {
+
+    if (event.target.dataset.action === "modifier") {
+
+    const id = event.target.dataset.id;
+    const plante = plantes.find((p) => p.id == id);
+
+    if (plante) {
+        remplirFormulaire(plante);
+        }
+    }
+
+});
