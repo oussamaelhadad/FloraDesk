@@ -1,7 +1,6 @@
 import "../css/style.css";
 import { getPlantes } from "./plants.js";
-import { afficherPlantes } from "./affichage.js";
-import { afficherKPIs } from "./affichage.js";
+import { afficherPlantes, afficherKPIs, rechercherPlant } from "./affichage.js";
 import { VFormulaire, remplirFormulaire } from "./validation.js";
 let plantes = await getPlantes();
 
@@ -72,3 +71,24 @@ function removePlant(plante) {
     }
 
 }
+
+const inputRecherche = document.getElementById("recherche");
+const emptyMessage = document.getElementById("empty-message");
+
+inputRecherche.addEventListener("input", () => {
+
+
+
+    const resultats = rechercherPlant(plantes);
+
+    afficherPlantes(resultats);
+    afficherKPIs(resultats);
+
+    if (resultats.length === 0) {
+        emptyMessage.hidden = false;
+    }
+    else {
+        emptyMessage.hidden = true;
+    }
+
+});

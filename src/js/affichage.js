@@ -76,3 +76,16 @@ export function afficherKPIs(plantes) {
 
     valeur.textContent = plantes.reduce((total, plante) => total + (plante.quantity * plante.price), 0) + " DH";
 }
+
+
+export function rechercherPlant (plantes) {
+    const rechercher = document.getElementById("recherche").value;
+
+     const resultats = plantes.filter((plante) => 
+        plante.name.toLowerCase().includes(rechercher) ||
+        plante.scientificName.toLowerCase().includes(rechercher)
+    );
+
+    return resultats
+
+}
