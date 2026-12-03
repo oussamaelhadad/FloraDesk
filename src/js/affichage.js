@@ -27,7 +27,7 @@ container.innerHTML = "";
     categorie.textContent = plante.category;
     description.textContent = plante.exposition;
     quantite.textContent = `Quantite: ${plante.quantity}`;
-    prix.textContent = `Prix: ${plante.price}`;
+    prix.textContent = `Prix: ${plante.price} DH`;
     btnM.textContent = "Modifier";
     btnS.textContent = "Suprimer";
     
@@ -55,6 +55,7 @@ container.innerHTML = "";
     image.className = "w-full h-48 object-cover rounded-xl";
     btnM.className = "inline-flex items-center justify-center bg-[#16834A] hover:bg-[#126B3C] text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm hover:shadow-md transition-all duration-300 active:scale-95 focus:outline-none focus:ring-2 focus:ring-[#16834A] focus:ring-offset-2 mt-3 mr-2";
     btnS.className = "inline-flex items-center justify-center bg-red-600 text-amber-50 text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm hover:shadow-md transition-all duration-300 active:scale-95 focus:outline-none focus:ring-2 focus:ring-red-400 focus:ring-offset-2 mt-3";
+    
     btnM.dataset.id = plante.id;
     btnS.dataset.id = plante.id;
     

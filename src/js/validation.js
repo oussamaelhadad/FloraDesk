@@ -137,9 +137,7 @@ export function VFormulaire(ajouterPlante) {
     const prixValide = validerprix();
     const imageValide = validerImageUrl();
 
-     if (
-        nomValide && nomSCValide && categorieValide && quantiteValide && expositionValide && prixValide && imageValide
-        ){
+     if (nomValide && nomSCValide && categorieValide && quantiteValide && expositionValide && prixValide && imageValide) {
 
     const nouvellePlante = {
     id: idAModifier || Date.now(),

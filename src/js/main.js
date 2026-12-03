@@ -18,7 +18,8 @@ VFormulaire((nouvellePlante) => {
 
     if (index !== -1) {
         plantes[index] = nouvellePlante;
-    } else {
+    } 
+    else {
         plantes.push(nouvellePlante);
     }
 
@@ -34,12 +35,40 @@ container.addEventListener("click", (event) => {
 
     if (event.target.dataset.action === "modifier") {
 
-    const id = event.target.dataset.id;
-    const plante = plantes.find((p) => p.id == id);
+        const id = event.target.dataset.id;
+        const plante = plantes.find((p) => p.id == id);
 
-    if (plante) {
-        remplirFormulaire(plante);
+        if (plante) {
+            remplirFormulaire(plante);
         }
     }
 
 });
+
+container.addEventListener("click", (eventD) => {
+    if (eventD.target.dataset.action === "supprimer") {
+
+        const id = eventD.target.dataset.id;
+        const plante = plantes.find((p) => p.id == id);
+
+        if (plante) {
+            removePlant(plante);
+        }
+
+
+    }
+});
+
+function removePlant(plante) {
+
+    const confirmation = confirm("Voulez-vous supprimer cette plante ?");
+
+    if (confirmation) {
+
+        plantes = plantes.filter((p) => p.id != plante.id);
+
+        afficherPlantes(plantes);
+        afficherKPIs(plantes);
+    }
+
+}
