@@ -89,3 +89,8 @@ export function rechercherPlant (plantes) {
     return resultats
 
 }
+
+export function filtrercategories (plantes) {
+    const categorie = document.getElementById("filtre-categorie");
+    
+}
