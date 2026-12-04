@@ -137,12 +137,10 @@ export function VFormulaire(ajouterPlante) {
     const prixValide = validerprix();
     const imageValide = validerImageUrl();
 
-     if (
-        nomValide && nomSCValide && categorieValide && quantiteValide && expositionValide && prixValide && imageValide
-        ){
+     if (nomValide && nomSCValide && categorieValide && quantiteValide && expositionValide && prixValide && imageValide) {
 
     const nouvellePlante = {
-    id: Date.now(),
+    id: idAModifier || Date.now(),
     name: nom.value.trim(),
     nomScientifique: nomSC.value.trim(),
     category: categorie.value,
@@ -156,7 +154,26 @@ export function VFormulaire(ajouterPlante) {
 
  form.reset();
 
+ idAModifier = null;
+
+
  }
 });
+
+}
+
+let idAModifier = null;
+
+export function remplirFormulaire(plante) {
+
+    idAModifier = plante.id;
+
+    nom.value = plante.name;
+    nomSC.value = plante.nomScientifique;
+    categorie.value = plante.category;
+    quantite.value = plante.quantity;
+    exposition.value = plante.exposition;
+    prix.value = plante.price;
+    imgurl.value = plante.image;
 
 }
