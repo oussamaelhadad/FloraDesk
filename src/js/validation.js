@@ -165,8 +165,9 @@ export function VFormulaire(ajouterPlante) {
 let idAModifier = null;
 
 export function remplirFormulaire(plante) {
-
+const butn = document.getElementById("btnAjtModf")
     idAModifier = plante.id;
+    butn.textContent = "Modifier"
 
     nom.value = plante.name;
     nomSC.value = plante.nomScientifique;
