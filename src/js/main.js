@@ -1,6 +1,7 @@
 import "../css/style.css";
 import { getPlantes } from "./plants.js";
-import { afficherPlantes, afficherKPIs, rechercherPlant } from "./affichage.js";
+import { afficherPlantes, afficherKPIs, rechercherPlant, filtrerCategories, trierParAlphCr,
+    trierParAlphDc, trierParQuantiteCr, trierParQuantiteDc, trierparprixCr, trierparprixDc } from "./affichage.js";
 import { VFormulaire, remplirFormulaire } from "./validation.js";
 let plantes = await getPlantes();
 
@@ -72,23 +73,59 @@ function removePlant(plante) {
 
 }
 
+let resultats = [...plantes];
+
 const inputRecherche = document.getElementById("recherche");
 const emptyMessage = document.getElementById("empty-message");
 
 inputRecherche.addEventListener("input", () => {
 
-
-
-    const resultats = rechercherPlant(plantes);
+    resultats = rechercherPlant(plantes);
 
     afficherPlantes(resultats);
     afficherKPIs(resultats);
 
-    if (resultats.length === 0) {
-        emptyMessage.hidden = false;
+    emptyMessage.hidden = resultats.length !== 0;
+});
+
+
+const categorie = document.getElementById("filtre-categorie");
+
+categorie.addEventListener("change", () => {
+
+    resultats = filtrerCategories(plantes);
+
+    afficherPlantes(resultats);
+    afficherKPIs(resultats);
+});
+
+
+const tri = document.getElementById("tri");
+
+tri.addEventListener("change", () => {
+
+    const plantResults = [...resultats];
+
+    if (tri.value === "nom-asc") {
+        trierParAlphCr(plantResults);
+
+    } else if (tri.value === "nom-desc") {
+        trierParAlphDc(plantResults);
+
+    } else if (tri.value === "prix-asc") {
+        trierparprixCr(plantResults);
+
+    } else if (tri.value === "prix-desc") {
+        trierparprixDc(plantResults);
+
+    } else if (tri.value === "quantite-asc") {
+        trierParQuantiteCr(plantResults);
+
+    } else if (tri.value === "quantite-desc") {
+        trierParQuantiteDc(plantResults);
     }
-    else {
-        emptyMessage.hidden = true;
-    }
+
+    afficherPlantes(plantResults);
+    afficherKPIs(plantResults);
 
 });

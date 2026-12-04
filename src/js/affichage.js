@@ -90,7 +90,59 @@ export function rechercherPlant (plantes) {
 
 }
 
-export function filtrercategories (plantes) {
+export function filtrerCategories(plantes) {
+
     const categorie = document.getElementById("filtre-categorie");
-    
+
+    if (categorie.value === "") {
+        return plantes;
+    }
+
+    const resultat = plantes.filter((plante) => {
+        return plante.category === categorie.value;
+    });
+
+    return resultat;
+}
+
+export function trierparprixCr(plantes) {
+    plantes.sort((a, b) => {
+        return a.price - b.price;
+    });
+    return plantes;
+}
+
+export function trierparprixDc(plantes) {
+    plantes.sort((a, b) => {
+        return b.price - a.price;
+    });
+    return plantes;
+}
+
+export function trierParAlphCr(plantes) {
+    plantes.sort((a, b) => {
+        return a.name.localeCompare(b.name);
+    });
+    return plantes;
+}
+
+export function trierParAlphDc(plantes) {
+    plantes.sort((a, b) => {
+        return b.name.localeCompare(a.name);
+    });
+    return plantes;
+}
+
+export function trierParQuantiteCr(plantes) {
+    plantes.sort((a, b) => {
+        return a.quantity - b.quantity;
+    });
+    return plantes;
+}
+
+export function trierParQuantiteDc(plantes) {
+    plantes.sort((a, b) => {
+        return b.quantity - a.quantity;
+    });
+    return plantes;
 }
