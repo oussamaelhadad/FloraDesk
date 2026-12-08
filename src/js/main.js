@@ -89,6 +89,7 @@ function actualiserRecherche() {
     );
 
     afficherPlantes(resultats);
+    afficherKPIs(plantes);
 
 
     emptyMessage.hidden = resultats.length !== 0;
@@ -125,7 +126,7 @@ tri.addEventListener("change", () => {
     }
 
     afficherPlantes(plantResults);
-    afficherKPIs(plantResults);
+    afficherKPIs(plantes);
 
 });
 
