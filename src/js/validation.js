@@ -142,7 +142,7 @@ export function VFormulaire(ajouterPlante) {
     const nouvellePlante = {
     id: idAModifier || Date.now(),
     name: nom.value.trim(),
-    nomScientifique: nomSC.value.trim(),
+    scientificName: nomSC.value.trim(),
     category: categorie.value,
     quantity: Number(quantite.value),
     exposition: exposition.value,
@@ -157,6 +157,8 @@ export function VFormulaire(ajouterPlante) {
  idAModifier = null;
 
 
+ document.getElementById("btnAjtModf").textContent = "Ajouter la plante";
+
  }
 });
 
@@ -170,7 +172,7 @@ const butn = document.getElementById("btnAjtModf")
     butn.textContent = "Modifier"
 
     nom.value = plante.name;
-    nomSC.value = plante.nomScientifique;
+    nomSC.value = plante.scientificName;
     categorie.value = plante.category;
     quantite.value = plante.quantity;
     exposition.value = plante.exposition;

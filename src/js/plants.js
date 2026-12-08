@@ -1,7 +1,20 @@
 export async function getPlantes() {
-    const response = await fetch("/plants.json");
-    const data = await response.json();
+    try {
+        const response = await fetch("/plants.json");
 
-    return data.plants;
+        if (!response.ok) {
+            throw new Error("Erreur lors du chargement des plantes");
+        }
+
+        const data = await response.json();
+
+        return data.plants;
+
+    } catch (error) {
+        console.log("Erreur :", error);
+         document.getElementById("plants-error").textContent =
+        "Impossible de charger les plantes. Veuillez réessayer.";
+        throw error;
+    }
+
 }
-
