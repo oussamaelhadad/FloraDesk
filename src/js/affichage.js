@@ -42,7 +42,7 @@ export function afficherPlantes(plantes) {
     }
 
     card.className =
-      "plant-card bg-white rounded-2xl p-5 shadow-lg border border-[#DCE8DF]";
+      "bg-white rounded-2xl p-5 shadow-lg border border-[#DCE8DF]";
 
     nom.className = "text-xl font-bold text-[#173B2B]";
     categorie.className = "text-sm text-[#16834A] font-medium mt-1";
