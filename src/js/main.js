@@ -1,8 +1,9 @@
 import "../css/style.css";
 import { getPlantes } from "./plants.js";
-import { afficherPlantes, afficherKPIs, rechercherPlant, filtrerCategories, trierParAlphCr,
-    trierParAlphDc, trierParQuantiteCr, trierParQuantiteDc, trierparprixCr, trierparprixDc } from "./affichage.js";
+import { afficherPlantes, afficherKPIs, rechercheEtCategory, trierParAlphCr,
+    trierParAlphDc, trierParQuantiteCr, trierParQuantiteDc, trierparprixCr, trierparprixDc, afficherWeather } from "./affichage.js";
 import { VFormulaire, remplirFormulaire } from "./validation.js";
+import { getWeather } from "./meteo.js";
 let plantes = await getPlantes();
 
 
@@ -73,31 +74,29 @@ function removePlant(plante) {
 
 }
 
-let resultats = [...plantes];
+
 
 const inputRecherche = document.getElementById("recherche");
+const categorie = document.getElementById("filtre-categorie");
 const emptyMessage = document.getElementById("empty-message");
 
-inputRecherche.addEventListener("input", () => {
+let resultats = [...plantes];
 
-    resultats = rechercherPlant(plantes);
+function actualiserRecherche() {
+
+    resultats = rechercheEtCategory(
+        plantes, inputRecherche.value.toLowerCase().trim(), categorie.value
+    );
 
     afficherPlantes(resultats);
-    afficherKPIs(resultats);
+
 
     emptyMessage.hidden = resultats.length !== 0;
-});
+}
 
+inputRecherche.addEventListener("input", actualiserRecherche);
 
-const categorie = document.getElementById("filtre-categorie");
-
-categorie.addEventListener("change", () => {
-
-    resultats = filtrerCategories(plantes);
-
-    afficherPlantes(resultats);
-    afficherKPIs(resultats);
-});
+categorie.addEventListener("change", actualiserRecherche);
 
 
 const tri = document.getElementById("tri");
@@ -128,4 +127,31 @@ tri.addEventListener("change", () => {
     afficherPlantes(plantResults);
     afficherKPIs(plantResults);
 
+});
+
+    const form = document.getElementById("meteo-form");
+    const loading = document.getElementById("meteo-loading");
+    const error = document.getElementById("meteo-error");
+            
+    form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+        loading.hidden = false;
+
+        try {
+        const data = await getWeather();
+
+        afficherWeather(data);
+
+        error.textContent = ""
+
+    } catch (err) {
+        
+
+        error.textContent = "Impossible de récupérer la météo. Vérifiez votre connexion ou le nom de la ville.";
+
+        console.log("Erreur météo :", err);
+
+    } finally {
+        loading.hidden = true;
+    }
 });

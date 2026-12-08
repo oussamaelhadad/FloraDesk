@@ -8,7 +8,7 @@
 
 <body class="min-h-screen bg-[url('/assests/images/backgroundImg.jpg')] bg-no-repeat bg-cover bg-center bg-fixed text-[#253D2D]">
 
-  <!-- Header -->
+
 <header class="bg-white/95 border-b border-[#DCE8DF] shadow-sm">
     <nav class="max-w-7xl mx-auto px-5 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
 
@@ -36,7 +36,7 @@ Inventaire</a>
  </header>
 
 
-<!-- Main -->
+
 <main class="max-w-7xl mx-auto px-5 py-8 space-y-10">
 
     <!-- Dashboard -->
@@ -58,10 +58,10 @@ Suivez votre inventaire et la santé de votre stock.
 </div>
 
 
-<!-- KPIs -->
+
 <div id="kpis" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
 
-<!-- Références -->
+
 <article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
 
 <div class="flex justify-between items-center mb-4">
@@ -82,7 +82,7 @@ Espèces enregistrées
 
 </article>
 
-<!-- Quantité -->
+
 <article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
 
 <div class="flex justify-between items-center mb-4">
@@ -100,7 +100,7 @@ Espèces enregistrées
 </article>
 
 
-<!-- Valeur -->
+
 <article class="bg-white rounded-2xl p-6 shadow-lg border border-[#DCE8DF]">
 
 <div class="flex justify-between items-center mb-4">
@@ -121,7 +121,6 @@ Espèces enregistrées
 </section>
 
 
-<!-- Météo -->
 <section id="meteo" aria-labelledby="meteo-title">
 
 <div class="bg-white rounded-2xl shadow-lg border border-[#DCE8DF] p-6 md:p-8">
@@ -133,8 +132,8 @@ Espèces enregistrées
 <p class="text-sm text-[#64748B] mt-2">Consultez la météo pour adapter l'arrosage de vos plantes.</p>
 </div>
 
-<!-- Recherche ville -->
-<form id="meteo-form" class="flex flex-col sm:flex-row gap-3">
+
+<form id="meteo-form" class="mt-6  from-[#F0FDF4] to-white border border-[#DCE8DF] rounded-2xl p-6 md:p-8 shadow-sm">
 
 <div class="flex-1">
 
@@ -150,23 +149,24 @@ class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:te
 aria-describedby="meteo-error"></div>
 
 <button
+id = "rechercheW"
 type="submit"
 class="sm:self-end bg-[#16834A] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#126B3C] active:scale-95 transition">
 Rechercher</button>
 </form>
 
-<!-- Loading -->
+
  <p id="meteo-loading" hidden aria-live="polite" class="text-[#16834A] font-medium text-sm mt-4">Chargement de la météo...</p>
 
 
-<!-- Error -->
+
  <p id="meteo-error" role="alert" class="text-red-600 text-sm mt-3"></p>
 
 
-<!-- Résultats météo -->
+
 <div id="meteo-resultats" class="mt-6">
 
-<!-- Résultats générés par JavaScript -->
+
 
 </div>
 
@@ -175,7 +175,7 @@ Rechercher</button>
 </section>
 
 
-<!-- Ajouter une plante --><section id="ajouter-plante" aria-labelledby="form-title">
+<section id="ajouter-plante" aria-labelledby="form-title">
 <div class="bg-white rounded-2xl shadow-lg border border-[#DCE8DF] p-6 md:p-8">
 
 <div class="mb-6">
@@ -190,7 +190,6 @@ Enregistrez une nouvelle plante dans votre inventaire.</p>
 <form id="plant-form" class="grid grid-cols-1 md:grid-cols-2 gap-5">
 
 
-<!-- Nom -->
 <div>
 
 <label for="nom" class="block text-sm font-semibold text-[#334155] mb-2">
@@ -206,7 +205,6 @@ aria-describedby="nom-error">
 
 <p id="nom-error" class="text-red-600 text-sm mt-1"></p>
 </div>
-<!-- Nom scientifique -->
 <div>
 <label for="nom-scientifique" class="block text-sm font-semibold text-[#334155] mb-2"> Nom scientifique * </label>
 
@@ -221,7 +219,6 @@ aria-describedby="nomSC-error">
 <p id="nomSC-error" class="text-red-600 text-sm mt-1"></p>
 </div>
 
-<!-- Catégorie -->
   <div>
 
 <label for="categorie" class="block text-sm font-semibold text-[#334155] mb-2">
@@ -235,10 +232,11 @@ Catégorie *
  aria-describedby="categorie-error">
 
 <option value="">Choisir une catégorie</option>
-<option value="Intérieur">Intérieur</option>
+<option value="Plante d'intérieur">Plante d'intérieur</option>
 <option value="Aromatique">Aromatique</option>
 <option value="Arbre fruitier">Arbre fruitier</option>
 <option value="Succulente">Succulente</option>
+<option value="Plante ornementale">Plante ornementale</option>
 </select>
 
 <p id="categorie-error" class="text-red-600 text-sm mt-1"></p>
@@ -246,7 +244,6 @@ Catégorie *
 </div>
 
 
-<!-- Exposition -->
 <div>
 
 <label for="exposition" class="block text-sm font-semibold text-[#334155] mb-2">
@@ -258,7 +255,6 @@ id="exposition"
  name="exposition"
 class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] rounded-xl px-4 py-3 outline-none focus:ring-2 focus:ring-[#16834A] focus:border-[#16834A] transition"
 aria-describedby="exposition-error">
-<p id="exposition-error" class="text-red-600 text-sm mt-1"></p>
 
 
 <option value="">Choisir une exposition</option>
@@ -269,11 +265,13 @@ aria-describedby="exposition-error">
 
 </select>
 
+<p id="exposition-error" class="text-red-600 text-sm mt-1"></p>
+
+
 
 </div>
 
 
-<!-- Quantité -->
 <div>
 <label for="quantite" class="block text-sm font-semibold text-[#334155] mb-2">
 Quantité *
@@ -290,7 +288,6 @@ aria-describedby="quantite-error">
 </div>
 
 
-<!-- Prix -->
 <div>
 <label for="prix" class="block text-sm font-semibold text-[#334155] mb-2">
  Prix unitaire (DH) *
@@ -309,7 +306,7 @@ aria-describedby="quantite-error">
 </div>
 
 
-<!-- Image -->
+
   <div class="md:col-span-2">
 
   <label for="image" class="block text-sm font-semibold text-[#334155] mb-2">
@@ -329,10 +326,11 @@ aria-describedby="image-error">
 </div>
 
 
-<!-- Button -->
+
 <div class="md:col-span-2 flex justify-end">
 
  <button
+ id = "btnAjtModf"
 type="submit"
 class="bg-[#16834A] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#126B3C] active:scale-95 transition">
  Ajouter la plante
@@ -344,7 +342,7 @@ class="bg-[#16834A] text-white px-6 py-3 rounded-xl font-semibold hover:bg-[#126
 </section>
 
 
-<!-- Inventaire -->
+
 <section id="inventaire" aria-labelledby="inventaire-title">
 
 <div class="mb-6 bg-[#173B2B]/90 rounded-2xl p-6 shadow-lg">
@@ -357,10 +355,10 @@ Consultez et gérez toutes vos plantes.</p>
 </div>
 
 
-<!-- Recherche, filtre, tri -->
+
 <div class="bg-white p-5 rounded-2xl shadow-lg border border-[#DCE8DF] grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
 
-<!-- Recherche -->
+
 <div>
 
 <label for="recherche" class="block text-sm font-semibold text-[#334155] mb-2">🔎 Recherche
@@ -373,11 +371,11 @@ class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] placeholder:te
 </div>
 
 
-<!-- Filtre -->
+
 <div>
 
  <label for="filtre-categorie" class="block text-sm font-semibold text-[#334155] mb-2">
-            Catégorie
+  Catégorie
  </label>
 
 <select
@@ -388,11 +386,12 @@ class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] rounded-xl px-
 <option value="Arbre fruitier">Arbre fruitier</option>
 <option value="Succulente">Succulente</option>
 <option value="Plante d'intérieur">Plante d'intérieur</option>
+<option value="Plante ornementale">Plante ornementale</option>
 
 </select>
 </div>
 
-<!-- Tri -->
+
  <div>
 
 <label for="tri" class="block text-sm font-semibold text-[#334155] mb-2">
@@ -414,7 +413,7 @@ class="w-full border border-[#CBD5E1] bg-[#F8FAFC] text-[#253D2D] rounded-xl px-
 </div>
 
 
- <!-- Plants cards -->
+
    <div
         id="plants-container"
         class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
