@@ -42,7 +42,7 @@ export function afficherPlantes(plantes) {
     }
 
     card.className =
-      "plant-card bg-white rounded-2xl p-5 shadow-lg border border-[#DCE8DF]";
+      "bg-white rounded-2xl p-5 shadow-lg border border-[#DCE8DF]";
 
     nom.className = "text-xl font-bold text-[#173B2B]";
     categorie.className = "text-sm text-[#16834A] font-medium mt-1";
@@ -94,7 +94,7 @@ export function afficherKPIs(plantes) {
 
 export function rechercheEtCategory(plantes, recherche, categorieChoisie) {
   const resultats = plantes.filter((plante) => {
-    const nomCorrespond = plante.name.toLowerCase().includes(recherche);
+    const nomCorrespond = plante.name.toLowerCase().includes(recherche.toLowerCase()) || plante.scientificName.toLowerCase().includes(recherche.toLowerCase());
 
     const categoryCorrespond =
       categorieChoisie === "" || plante.category === categorieChoisie;
@@ -179,25 +179,26 @@ export function afficherWeather(data) {
   wind.textContent = "vent :" + data.current.wind_speed_10m + "km/h";
   humidity.textContent = "humidity :" + data.current.relative_humidity_2m + "%";
 
-  if (precipitation > 5) {
+  if (data.current.precipitation > 5) {
     Conseil.textContent =
       "Les précipitations sont importantes. Réduisez l'arrosage extérieur.";
-  } else if (precipitation > 0) {
-    Conseil.textContent =
-      "La pluie apporte suffisamment d'eau. Évitez les arrosages inutiles.";
-  } else if (temperature >= 35) {
-    Conseil.textContent =
-      "La chaleur est très élevée. Vérifiez régulièrement l'humidité du sol.";
-  } else if (temperature >= 28) {
-    Conseil.textContent =
-      "Il fait chaud. Privilégiez l'arrosage tôt le matin ou en fin de journée.";
-  } else if (wind > 35) {
+
+} else if (data.current.wind_speed_10m > 35) {
     Conseil.textContent =
       "Le vent est fort. Surveillez le dessèchement du sol.";
-  } else {
+
+} else if (data.current.temperature_2m >= 35) {
+    Conseil.textContent =
+      "La chaleur est très élevée. Vérifiez régulièrement l'humidité du sol.";
+
+} else if (data.current.temperature_2m >= 28) {
+    Conseil.textContent =
+      "Il fait chaud. Privilégiez l'arrosage tôt le matin ou en fin de journée.";
+
+} else {
     Conseil.textContent =
       "Les conditions météo sont favorables. Maintenez un arrosage régulier selon les besoins de vos plantes.";
-  }
+}
 
   container.append(ville, temperature, precipitation, wind, humidity, Conseil);
 }
