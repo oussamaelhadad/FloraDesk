@@ -1,9 +1,11 @@
 export async function getPlantes() {
     try {
-        const response = await fetch("/plants.json");
+        const url = `${import.meta.env.BASE_URL}plants.json`;
+
+        const response = await fetch(url);
 
         if (!response.ok) {
-            throw new Error("Erreur lors du chargement des plantes");
+            throw new Error(`Erreur HTTP : ${response.status}`);
         }
 
         const data = await response.json();
@@ -11,9 +13,7 @@ export async function getPlantes() {
         return data.plants;
 
     } catch (error) {
-        console.log("Erreur :", error);
-         document.getElementById("plants-error").textContent =
-        "Impossible de charger les plantes. Veuillez réessayer.";
+        console.error("Erreur de chargement des plantes :", error);
         throw error;
     }
 
