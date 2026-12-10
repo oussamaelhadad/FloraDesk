@@ -156,3 +156,20 @@ tri.addEventListener("change", () => {
         loading.hidden = true;
     }
 });
+
+
+
+
+
+
+const btn = document.getElementById("btn-changer")
+
+btn.addEventListener("click", () => {
+    const plant = document.querySelectorAll(".plants")
+
+    const arr = Array.from(plant);
+
+    arr.map((p) => {
+        arr[0].classList.add()
+    })
+})
